@@ -14,3 +14,5 @@ Features:
 - Real-time prediction
 
 Accuracy: ~98%
+## 📷 Output
+![Output](https://github.com/user-attachments/assets/061ebe84-d730-481b-9645-90e60b23e3aa)
