@@ -28,6 +28,7 @@ y_pred = model.predict(X_test_vec)
 print("Accuracy:", accuracy_score(y_test, y_pred))
 
 # Test your own message
-msg = ["You won a free iPhone! Click now"]
-msg_vec = vectorizer.transform(msg)
-print("Prediction:", "Spam" if model.predict(msg_vec)[0] else "Not Spam")
+while True:
+    user_input = input("Enter message: ")
+    vec = vectorizer.transform([user_input])
+    print("Spam" if model.predict(vec)[0] else "Not Spam")
